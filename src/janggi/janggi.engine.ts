@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto';
-import type { GameRoom } from '../../rooms/room.types.js';
-import type { BoardState } from '../board/board.types.js';
+import type { GameRoom } from '../rooms/room.types.js';
+import type { BoardState } from './board.types.js';
 import { initialJanggi, janggiCheck, janggiMoves, facingKings } from './janggi.js';
 type Command = {
     id?: unknown;

@@ -1,5 +1,5 @@
-import type { GameType } from '../games/catalog.js';
-import type { BoardState } from '../games/board/board.types.js';
+import type { GameType } from '../janggi/game.types.js';
+import type { BoardState } from '../janggi/board.types.js';
 
 export interface GameRoom {
   id: string;

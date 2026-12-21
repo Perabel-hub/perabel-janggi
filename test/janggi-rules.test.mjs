@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { janggiMoves } from '../dist/games/janggi/janggi.js';
+import { janggiMoves } from '../dist/janggi/janggi.js';
 
 test('blocks horse legs, elephant paths and cannon capture of another cannon', () => {
   const board = Array(90).fill('');
